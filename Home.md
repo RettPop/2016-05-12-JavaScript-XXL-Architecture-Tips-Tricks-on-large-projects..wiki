@@ -1,8 +1,8 @@
 **Name:** "JavaScript XXL: Architecture, Tips & Tricks on large projects"
 
-**Landing page:** [https://events.epam.com/events/javascript-xxl]
+**Landing page:** [https://events.epam.com/events/javascript-xxl](https://events.epam.com/events/javascript-xxl)
 
-**Stream:** [https://www.youtube.com/watch?v=0hvNrcx3EEc]
+**Stream:** [https://www.youtube.com/watch?v=0hvNrcx3EEc](https://www.youtube.com/watch?v=0hvNrcx3EEc)
 
 
 Books recommended:
@@ -13,7 +13,9 @@ Books recommended:
 
 1. Carnegie Mellon University: “Documenting Software architecture"
 
+
 Гильдии — группы сотрудников разных команд одного проекта. Обсуждают принятые решения, анализируют влияние тех или иных изменений на разные части проекта. Делятся знаниями. 
+
 
 Two levels of code review: 
 
@@ -22,6 +24,7 @@ Two levels of code review:
 1. cross team review tends to check code compatibility with different teams’ code.
 
 To be merged to master diff should have at least 2 points during reviews. 
+
 
 Epam's DHL project uses Gerit, ESLint.
 
